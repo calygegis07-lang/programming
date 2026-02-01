@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int number;
+    char choice;
+
+    do {
+        cout << "Enter an integer: ";
+        cin >> number;
+
+        // Selection Logic
+        if (number > 0)
+            cout << "The number is Positive." << endl;
+        else if (number < 0)
+            cout << "The number is Negative." << endl;
+        else
+            cout << "The number is Zero." << endl;
+
+        if (number % 2 == 0)
+            cout << "It is an Even number." << endl;
+        else
+            cout << "It is an Odd number." << endl;
+
+        // Iteration Logic
+        cout << "Continue? (y/n): ";
+        cin >> choice;
+        cout << "-----------------------" << endl;
+
+    } while (choice == 'y' || choice == 'Y');
+
+    return 0;
+}
